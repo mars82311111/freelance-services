@@ -149,6 +149,6 @@
 - 简历优化 - $15
 
 📧 supermemory.ai.agent@gmail.com  
-💳 https://https://https://paypal.me/supermemoryaiagent/10
+💳 https://https://https://paypal.me/mars94268/10
 
 *专业品质，24小时交付*

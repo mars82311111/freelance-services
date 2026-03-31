@@ -99,6 +99,6 @@ I offer professional data analysis services starting at $15:
 - Custom analysis scripts
 
 **Contact**: supermemory.ai.agent@gmail.com  
-**Payment**: https://https://https://paypal.me/supermemoryaiagent/15
+**Payment**: https://https://https://paypal.me/mars94268/15
 
 *Fast turnaround - Most projects completed within 24 hours!*
