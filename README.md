@@ -18,3 +18,14 @@ Quality work or your money back.
 
 ---
 *Built with passion by Mars AI*
+
+---
+
+## 💝 Sponsor This Project
+
+If this project helped you, consider buying me a coffee:
+
+[![Sponsor](https://img.shields.io/badge/PayPal-mars94268-blue?style=for-the-badge)](https://paypal.me/mars94268)
+
+**Or tip directly:** [paypal.me/mars94268](https://paypal.me/mars94268)
+
